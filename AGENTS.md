@@ -21,8 +21,8 @@ Read-first entry point for AI agents working in Sector Hulls N' Intergalactic Tr
 | `src/` | Java source. `src/author/modname/SHITPlugin.java` is the mod plugin. Starlight Bunny scripts live in `src/shit/slb/` (`hullmods/`, `shipsystems/`, `shipsystems/ai/`, `weapons/`). |
 | `jars/SHIT.jar` | Compiled classes the game loads. Must contain `author/modname/SHITPlugin.class` plus every script class named by SHIT data files. |
 | `docs/superpowers/` | Design specs, implementation plans, and reports (for example `docs/superpowers/specs/2026-12-24-starlight-bunny-design.md`, `docs/superpowers/plans/2026-12-24-starlight-bunny.md`, and `docs/superpowers/reports/2026-12-24-starlight-bunny-change-report.md`). |
-| `docs/agent/` | Agent guides: workflow, build and test, pitfalls, one-shot prompt. |
-| `.opencode/skills/starsector-ship-clone/` | Optional OpenCode skill wrapper around this same playbook. Not required; agents without a skill tool use this file and `docs/agent/`. |
+| `docs/agent/` | Agent guides: workflow, build and test, pitfalls, one-shot prompt, and the standalone guides under `skills/`. |
+| `.opencode/skills/` | Optional wrappers for agents that discover skills. Canonical guides live in `docs/agent/skills/`; all agents can read them directly. |
 
 Outside this folder: the sibling source mod Ship/Weapon Pack lives at `/Users/van/Downloads/Ship and Weapon Pack/` (`swp`). It is a read-only template source and runtime dependency. Its folder may be moved later.
 
@@ -81,6 +81,10 @@ Make a new SHIT ship called [name], cloned from the [template ship] in [source m
 
 | Document | Purpose |
 |---|---|
+| [docs/agent/skills/pr-description.md](docs/agent/skills/pr-description.md) | Standalone PR description guide (Summary, Changes, Testing). |
+| [docs/agent/skills/unslop.md](docs/agent/skills/unslop.md) | Standalone prose cleanup guide for AI writing patterns. |
+| [docs/agent/skills/deslop.md](docs/agent/skills/deslop.md) | Standalone code cleanup guide for AI-generated slop. |
+| [docs/agent/skills/principle-type-system-discipline.md](docs/agent/skills/principle-type-system-discipline.md) | Standalone type design guide for statically typed languages. |
 | [docs/agent/workflow.md](docs/agent/workflow.md) | Field-by-field clone workflow, phases 0 to 5, with the worked `swp_excelsior` to `SHIT_SLB` example. |
 | [docs/agent/build-and-test.md](docs/agent/build-and-test.md) | Compile, rebuild `jars/SHIT.jar`, validate, make a temporary copy and test mission, launch, and report. |
 | [docs/agent/pitfalls.md](docs/agent/pitfalls.md) | Known failure modes and fixes for this mod. |
