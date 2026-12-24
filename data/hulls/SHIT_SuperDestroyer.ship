@@ -1,0 +1,220 @@
+{
+    "hullName": "Super Destroyer",
+    "hullId": "SHIT_SuperDestroyer",
+    "hullSize": "CAPITAL_SHIP",
+    "style": "MIDLINE",
+    "spriteName": "graphics/SHIT/ships/superdestroyer/superdestroyer.png",
+    "height": 312,
+    "width": 120,
+    "center": [
+        60, 121.5
+    ],
+    "collisionRadius": 190.5,
+    "coversColor": "",
+    "shieldCenter": [
+        34.5, 0
+    ],
+    "shieldRadius": 162.5,
+    "viewOffset": 0,
+    "builtInWings": [],
+    "builtInModules": null,
+    "weaponSlots": [
+        {
+            "id": "WS 002",
+            "size": "LARGE",
+            "type": "ENERGY",
+            "mount": "TURRET",
+            "arc": 270,
+            "angle": 0,
+            "locations": [
+                     155,        0
+            ]
+        },
+        {
+            "id": "WS 001",
+            "size": "MEDIUM",
+            "type": "BALLISTIC",
+            "mount": "TURRET",
+            "arc": 270,
+            "angle": 0,
+            "locations": [
+                    -0.5,        0
+            ]
+        },
+        {
+            "id": "WS 000",
+            "size": "MEDIUM",
+            "type": "BALLISTIC",
+            "mount": "TURRET",
+            "arc": 270,
+            "angle": 0,
+            "locations": [
+                    22.5,        0
+            ]
+        },
+        {
+            "id": "WS 003",
+            "size": "MEDIUM",
+            "type": "BALLISTIC",
+            "mount": "HARDPOINT",
+            "arc": 160,
+            "angle": 270,
+            "locations": [
+                   124.5,       -8
+            ]
+        },
+        {
+            "id": "WS 004",
+            "size": "MEDIUM",
+            "type": "BALLISTIC",
+            "mount": "HARDPOINT",
+            "arc": 160,
+            "angle": 90,
+            "locations": [
+                   124.5,        8
+            ]
+        },
+        {
+            "id": "WS 005",
+            "size": "MEDIUM",
+            "type": "MISSILE",
+            "mount": "HARDPOINT",
+            "arc": 160,
+            "angle": 270,
+            "locations": [
+                    93.5,       -9
+            ]
+        },
+        {
+            "id": "WS 006",
+            "size": "MEDIUM",
+            "type": "MISSILE",
+            "mount": "HARDPOINT",
+            "arc": 160,
+            "angle": 90,
+            "locations": [
+                    93.5,        9
+            ]
+        },
+        {
+            "id": "WS 007",
+            "size": "MEDIUM",
+            "type": "BALLISTIC",
+            "mount": "HARDPOINT",
+            "arc": 160,
+            "angle": 270,
+            "locations": [
+                    62.5,       -8
+            ]
+        },
+        {
+            "id": "WS 008",
+            "size": "MEDIUM",
+            "type": "BALLISTIC",
+            "mount": "HARDPOINT",
+            "arc": 160,
+            "angle": 90,
+            "locations": [
+                    62.5,        8
+            ]
+        }
+    ],
+    "engineSlots": [
+        {
+            "location": [
+                -123.5, -7
+            ],
+            "length": 36.5,
+            "width": 24,
+            "angle": 180,
+            "contrailSize": 12,
+            "style": "HIGH_TECH"
+        },
+        {
+            "location": [
+                -123.5, 7
+            ],
+            "length": 36.5,
+            "width": 24,
+            "angle": 180,
+            "contrailSize": 12,
+            "style": "HIGH_TECH"
+        },
+        {
+            "location": [
+                -121.5, -18.5
+            ],
+            "length": 34,
+            "width": 25,
+            "angle": 180,
+            "contrailSize": 12,
+            "style": "HIGH_TECH"
+        },
+        {
+            "location": [
+                -121.5, 18.5
+            ],
+            "length": 34,
+            "width": 25,
+            "angle": 180,
+            "contrailSize": 12,
+            "style": "HIGH_TECH"
+        },
+        {
+            "location": [
+                -114, -49.5
+            ],
+            "length": 42,
+            "width": 13,
+            "angle": 180,
+            "contrailSize": 12,
+            "style": "HIGH_TECH"
+        },
+        {
+            "location": [
+                -114, 49.5
+            ],
+            "length": 42,
+            "width": 13,
+            "angle": 180,
+            "contrailSize": 12,
+            "style": "HIGH_TECH"
+        }
+    ],
+    "bounds": [
+            -121,       24,
+           -97.5,       27,
+           -97.5,       38,
+          -110.5,       41,
+          -113.5,       54,
+        
+            -108,     59.5,
+             -41,     58.5,
+           -33.5,       42,
+           -19.5,       38,
+              31,     37.5,
+        
+              37,     28.5,
+             184,       27,
+             184,     14.5,
+             165,     13.5,
+             165,    -13.5,
+        
+             184,    -14.5,
+             184,      -27,
+              37,    -28.5,
+              31,    -37.5,
+           -19.5,      -38,
+        
+           -33.5,      -42,
+             -41,    -58.5,
+            -108,    -59.5,
+          -113.5,      -54,
+          -110.5,      -41,
+        
+           -97.5,      -38,
+           -97.5,      -27,
+            -121,      -24
+    # 28 points total.
+    ]
+}

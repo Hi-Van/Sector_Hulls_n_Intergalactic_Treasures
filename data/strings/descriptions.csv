@@ -1,0 +1,54 @@
+id,type,text1,text2,text3,text4,notes,,,
+# Types: WEAPON,SHIP,RESOURCE,CUSTOM,ACTION_TOOLTIP,ASTEROID,PLANET,SHIP_SYSTEM,FACTION,TERRAIN
+#astral,SHIP,Text goes here,,,,,,,
+SHIT_Empyrean,SHIP,"Commissioned under a black-budget initiative in the final days before the Collapse, the Empyrean was designed as a fast-response capital ship powered by a synthetic quasar singularity. Every aspect of its construction was dictated by AI models, resulting in a hull far ahead of its time. When the Collapse came, the project seemingly vanished into bureaucratic limbo with only fragmented records hinting at what might have been... until now.
+
+Welcome to TriPadDataRecovery.EXE (v8.97A.64 - Alpha Branch)
+// scraping data . . . done.
+// compiling data . . . done.
+// decoding data . . . done.
+
+[ERROR] DATA CORRUPTED IN SECTORS 5, 91, 212
+
+. . .
+
+Override successful
+
+Complete!
+
+[Date C+82.12] 
+[04:04:39] Hybrasil, this is the TTS Long Run reporting in from staging point November. Fleet has assembled, proceeding with Operation Argonaut.
+[04:22:39] TTS Magdeburg and TTS Panther report debris near Misha IV black site. Reports inconsistent with briefing, we're sending in salvage rigs to investigate.
+[04:54:11] Command, Misha IV is... beautiful. Probes report rich resource deposits, a perfect atmospheric composition of nitrogen and oxygen... Survey data will be compiled for review.
+[04:55:59] (Indistinct chatter) ""... it's kind of beautiful out here, I've never seen lights like those...""
+[04:56:04] [Transmissions] [Communications from TTS Roadless Camelot, TTS Sidehill, TTS Pied Piper terminate]
+[04:56:21] Contact, exchanging fire. We have confirmed visual of the vessel. Salvage rigs have been wiped out, Hyperions moving to engage.
+[04:56:27] That's... command, briefing inconsistent. This isn't an AI vesse-
+[04:56:31] [Transmissions] [Communications from TTS Magdeburg, TTS Nagato terminate]
+[04:56:43] [Transmissions] [Communications from TTS Daggerpoint, TTS Panther terminate]
+[04:56:47] HYBRASIL, THIS IS THE TTS LONG RUN. PARAGON-CLASS TTS DAGGERPOINT IS DOWN. REPEAT, DAGGERPOINT IS DOWN. AURORA-CLASS ESCORT TTS LONGBOW IS... OH MY GOD.
+[04:56:49] [Tactical] [Target flux readings exceed instrument maximums]
+[04:56:51] [Transmissions] [Communications from TTS Longbow terminates]
+[04:56:54] [Transmissions] Outbound TTS Long Run SOS signal to Hybrasil High Command
+[04:56:55] [Transmissions] Outbound TTS Long Run SOS signal to Hybrasil High Command
+[04:56:56] [Transmissions] Outbound TTS Long Run SOS signal to Hybrasil High Command
+[04:56:59] HYBRASIL, THIS IS THE TTS LONG RUN, REQUESTING REINFORCEMENTS! 
+[04:57:09] [Transmissions] [Communications from TTS Katan terminates]
+[04:57:15] [Transmissions] [Communications from TTS Yanagi terminates]
+[04:57:22] [Transmissions] [TTS Longrun issues full retreat]
+[04:57:30] THE FLEET IS GONE, REPEAT, THE FLEET IS GONE. COMMAND, REQUESTING REINFORCEMENTS!
+[04:58:02] TTS LONG RUN SOS! OUR TACHYONS AREN'T DOING A DAMN THING, TTS LONG RUN SOS!
+[04:58:21] [Tactical] [Target flux readings exceed instrument maximums]
+[04:58:23] TTS LONG RUN SOS, FORTRESS SHIELD FAILING! TTS LONG RUN SO-
+
+End of log. 
+
+Thank you for using TriPadDataRecovery. For assistance, please contact the Eochu Bres TriPad department.",,,,,Domain Culminum,,
+SHIT_Quasar_Cannon,WEAPON,"""I never considered myself an adherent of the faith, but lately... the team and I are beginning to understand.""","- Unknown researcher, transcript from black site Misha IV",,,,Domain Culminum,,
+SHIT_Quasar_Pulse,WEAPON,"""... a means to utilize the same transplutonic-enriched coils for low-yield pulses matching a traditional thermal equivalent.""","- Development Log #91, recovered from black site Misha IV",,,,Domain Culminum,,
+SHIT_CLS,WEAPON,"""Sensors officer reports ionic traces, but the salvage team reports no ion burns. Either someone's lying, or I'm going to need to get HEGINT on the line.""","- Intercept, HEGINT Classified",,,,Domain Culminum,,
+M_Drive,SHIP_SYSTEM,Temporarily overcharges thrusters to enable short bursts of extreme omnidirectional movement.,Temporal Shift,,,,Domain Culminum,,
+SHIT_SLB,SHIP,"A relic of the Collapse rebuilt around reverse-flux phase architecture. The Starlight Bunny carries the Excelsior's impossible drive into battle with its own reactor bloom, emerald phase fields, and a pair of antimatter SRM pods slotted beside a flux-shunting hypershunt cannon. Its systems demand constant care, but in the hands of a reckless captain it moves like a rumor through p-space.",,,,,Domain Culminum,,
+SHIT_SLB_Cannon,WEAPON,"A rebuilt hypershunt cannon that drains the ship's flux with every shot. Damage scales with the vessel's current flux, turning near-overload into terrifying firepower.",,,,,Domain Culminum,,
+SHIT_SLB_PhaseDrive,SHIP_SYSTEM,"The ship tears into p-space using techniques lost to humanity. Unlike standard phase systems, the Phase Drive drains flux, draining reserves while operational. Greatly increases ship speed and repairs the ship while phased.",Phase Drive,,,,Domain Culminum,,
+SHIT_SLB_PhaseShunt,SHIP_SYSTEM,"This system shunts away nearby objects into p-space, shedding them from the observable universe. Generates flux for each projectile shunted.",Phase Shunt,,,,Domain Culminum,,

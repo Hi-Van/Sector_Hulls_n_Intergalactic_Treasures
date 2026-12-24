@@ -1,0 +1,28 @@
+{
+	"id":"SHIT_Quasar_Pulse",  # this id must match what's in the spreadsheet
+	"specClass":"projectile",
+	"type":"ENERGY",
+	"size":"LARGE",
+	"displayArcRadius":450,
+	"turretSprite":"graphics/SHIT/weapons/SHIT_Quasar_Cannon.png",
+	"turretGlowSprite":"graphics/SHIT/weapons/SHIT_Quasar_Cannon_Glow.png",
+	"hardpointSprite":"graphics/SHIT/weapons/SHIT_Quasar_Cannon.png",
+	"hardpointGlowSprite":"graphics/SHIT/weapons/SHIT_Quasar_Cannon_Glow.png",
+	"turretOffsets":[25, -4.5, 25, 4.5],
+	"turretAngleOffsets":[0, 0],
+	"hardpointOffsets":[37, -4.5, 37, 4.5],
+	"hardpointAngleOffsets":[0, 0],
+	"barrelMode":"ALTERNATING", # LINKED or ALTERNATING.  whether barrels fire at the same time or alternate.
+	"animationType":"GLOW",
+	"glowColor":[123,230,255,255],
+	"muzzleFlashSpec":{
+			"length":30.0,
+			"spread":5.0,
+			"particleSizeMin":15.0,
+			"particleSizeRange":20.0,
+			"particleDuration":0.12,
+			"particleCount":10,
+			"particleColor":[123,230,255,255]},		
+	"projectileSpecId":"Quasar_Pulse_Shot",  # projectile that will be fired
+	"fireSoundTwo":"Quasar_Pulse",	
+}

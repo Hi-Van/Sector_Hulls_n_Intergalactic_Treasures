@@ -1,0 +1,12 @@
+name,id,tech/manufacturer,tags,rarity,tier,base value,range,damage/second,damage/shot,emp,impact,turn rate,OPs,ammo,ammo/sec,reload size,energy/shot,type,energy/second,chargeup,chargedown,burst size,burst delay,min spread,max spread,spread/shot,spread decay/sec,beam speed,proj speed,launch speed,flight time,proj hitpoints,customPrimary,customPrimaryHL,for weapon tooltip>>,primaryRoleStr,customAncillaryHL,noDPSInTooltip,hints,groupTag
+Chaselight Seeker,SHIT_CLS,Domain Culminum,utility20,,3,2800,1500,,200,100,30,0,0,2,0.2,2,100,ENERGY,,0,3.0,1,,0,0,0,0,,850,500,2.6,200,,,,Suppression,,,"DO_NOT_AIM, DO_NOT_CONSERVE, SYSTEM, SHOW_IN_CODEX, USE_VS_FRIGATES, MISSILE_SPREAD","utility8, missile9, strike7, omega, restricted"
+Quasar Cannon,SHIT_Quasar_Cannon,Domain Culminum,utility20,,3,8000,1000,3250,,1000,150,0,0,,,,,ENERGY,3100,2,1,1,8,,,,,10000,,,,,Fires an extremely powerful beam of stellar energy after a brief charge.,,,Particle Accelerator,,,"DO_NOT_AIM, DO_NOT_CONSERVE, SYSTEM, SHOW_IN_CODEX, DANGEROUS",
+Quasar Pulser,SHIT_Quasar_Pulse,Domain Culminum,utility20,,3,6000,800,,400,0,50,0,0,12,1,3,350,ENERGY,,,0.6,3,0.20,0,0,0,0,,2400,,,100,Fires a three-shot volley of condensed energy.,,,General,,,"DO_NOT_AIM, DO_NOT_CONSERVE, SYSTEM, SHOW_IN_CODEX",
+Empyrean_Glow,SHIT_Empyrean_Glow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,
+Hypershunt Cannon,SHIT_SLB_Cannon,Domain Culminum,restricted,,3,9000,600,,220,220,220,20,50,,,,20,ENERGY,,0,0.25,1,,0,0,0,0,,1000,,,100,Drains flux with each shot. Damage per shot scales between %s and %s depending on current flux level (up to %s).,20 | 220 | 6000,,General,,,"SYSTEM,SHOW_IN_CODEX",
+Hypershunt Cannon,SHIT_SLB_Cannon_0,Domain Culminum,,,3,,600,,20,20,20,0,25,,,,20,ENERGY,,0,0.25,1,,0,0,0,0,,1000,,,100,,,,,,,SYSTEM,
+Hypershunt Cannon,SHIT_SLB_Cannon_4,Domain Culminum,,,3,,625,,60,60,60,0,25,,,,40,ENERGY,,0,0.25,1,,0,0,0,0,,1100,,,125,,,,,,,SYSTEM,
+Hypershunt Cannon,SHIT_SLB_Cannon_12,Domain Culminum,,,3,,650,,100,100,100,0,25,,,,60,ENERGY,,0,0.25,1,,0,0,0,0,,1200,,,150,,,,,,,SYSTEM,
+Hypershunt Cannon,SHIT_SLB_Cannon_24,Domain Culminum,,,3,,675,,140,140,140,0,25,,,,80,ENERGY,,0,0.25,1,,0,0,0,0,,1300,,,175,,,,,,,SYSTEM,
+Hypershunt Cannon,SHIT_SLB_Cannon_40,Domain Culminum,,,3,,700,,180,180,180,0,25,,,,100,ENERGY,,0,0.25,1,,0,0,0,0,,1400,,,200,,,,,,,SYSTEM,
+Hypershunt Cannon,SHIT_SLB_Cannon_60,Domain Culminum,,,3,,725,,220,220,220,0,25,,,,120,ENERGY,,0,0.25,1,,0,0,0,0,,1500,,,225,,,,,,,SYSTEM,

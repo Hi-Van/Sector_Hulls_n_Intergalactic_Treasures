@@ -1,0 +1,187 @@
+{
+    "hullName": "Starlight Bunny",
+    "hullId": "SHIT_SLB",
+    "hullSize": "FRIGATE",
+    "spriteName": "graphics/SHIT/ships/starlightbunny/SHIT_SLB.png",
+    "style": "SHIT_SLB",
+    "height": 107,
+    "width": 102,
+    "center": [
+        51,
+        54
+    ],
+    "collisionRadius": 60,
+    "shieldCenter": [
+        4,
+        0
+    ],
+    "shieldRadius": 52.5,
+    "viewOffset": 0,
+    "builtInMods": [
+        "shit_slb_reactor",
+        "shit_slb_phasedrive",
+        "high_maintenance",
+        "phasefield",
+        "delicate"
+    ],
+    "builtInWeapons": {
+        "WS0001": "SHIT_SLB_Cannon"
+    },
+    "weaponSlots": [
+        {
+            "id": "WS0001",
+            "size": "MEDIUM",
+            "type": "BUILT_IN",
+            "mount": "HARDPOINT",
+            "arc": 5,
+            "angle": 0,
+            "locations": [
+                19,
+                0
+            ]
+        },
+        {
+            "id": "WS0002",
+            "size": "SMALL",
+            "type": "MISSILE",
+            "mount": "HARDPOINT",
+            "arc": 5,
+            "angle": 0,
+            "locations": [
+                9.5,
+                23
+            ]
+        },
+        {
+            "id": "WS0003",
+            "size": "SMALL",
+            "type": "MISSILE",
+            "mount": "HARDPOINT",
+            "arc": 5,
+            "angle": 0,
+            "locations": [
+                9.5,
+                -23
+            ]
+        }
+    ],
+    "engineSlots": [
+        {
+            "location": [
+                -31,
+                0
+            ],
+            "length": 80,
+            "width": 26,
+            "angle": 180,
+            "contrailSize": 26,
+            "style": "SHIT_SLB"
+        },
+        {
+            "location": [
+                -24,
+                16.5
+            ],
+            "length": 48,
+            "width": 14,
+            "angle": 172,
+            "contrailSize": 14,
+            "style": "SHIT_SLB"
+        },
+        {
+            "location": [
+                -24,
+                -16.5
+            ],
+            "length": 48,
+            "width": 14,
+            "angle": -172,
+            "contrailSize": 14,
+            "style": "SHIT_SLB"
+        }
+    ],
+    "bounds": [
+        47,
+        22,
+        44,
+        19,
+        46,
+        14,
+        24,
+        13,
+        38,
+        10,
+        40,
+        4,
+        47,
+        2,
+        46,
+        -2,
+        39,
+        -4,
+        38,
+        -9,
+        24,
+        -12,
+        46,
+        -13,
+        46,
+        -22,
+        14,
+        -23,
+        4,
+        -34,
+        -4,
+        -34,
+        -7,
+        -43,
+        -23,
+        -43,
+        -24,
+        -20,
+        -34,
+        -23,
+        -37,
+        -28,
+        -43,
+        -28,
+        -46,
+        -24,
+        -44,
+        -16,
+        -33,
+        -9,
+        -34,
+        -4,
+        -43,
+        -3,
+        -43,
+        4,
+        -34,
+        5,
+        -33,
+        10,
+        -44,
+        17,
+        -46,
+        25,
+        -43,
+        29,
+        -37,
+        29,
+        -34,
+        24,
+        -24,
+        21,
+        -23,
+        44,
+        -7,
+        44,
+        -4,
+        35,
+        4,
+        35,
+        14,
+        24
+    ]
+}

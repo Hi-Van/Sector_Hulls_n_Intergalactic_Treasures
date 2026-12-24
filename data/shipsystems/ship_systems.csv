@@ -1,0 +1,4 @@
+name,id,flux/second,f/s (base rate),f/s (base cap),flux/use,f/u (base rate),f/u (base cap),cr/u,max uses,regen,charge up,active,down,cooldown,toggle,noDissipation,noHardDissipation,hardFlux,noFiring,noTurning,noStrafing,noAccel,noShield,noVent,isPhaseCloak,tags,icon
+Temporal Shift,M_Drive,,,,,,,,3,0.07,0.04,0.15,0.85,3,,,,,true,,,,false,,,,graphics/icons/hullsys/maneuvering_jets.png
+Phase Drive,SHIT_SLB_PhaseDrive,,,,,,,,,,0.2,,0.2,3,TRUE,,TRUE,TRUE,TRUE,,,,TRUE,,TRUE,"restricted, defensive, movement",graphics/icons/hullsys/phase_cloak.png
+Phase Shunt,SHIT_SLB_PhaseShunt,,,,,,0.05,,3,0.25,0.1,,0.25,0.65,,,,TRUE,,,,,,,,"restricted, defensive",graphics/icons/hullsys/quantum_disruptor.png

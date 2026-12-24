@@ -1,0 +1,10 @@
+{
+	"graphics":{
+		"shit_indicators":{
+			"shit_slb_indicator":"graphics/ui/icons/64x_circle.png",
+		},
+		"fx":{
+			"trail_clean":"graphics/SHIT/fx/trails_clean.png",
+		},
+	}
+}

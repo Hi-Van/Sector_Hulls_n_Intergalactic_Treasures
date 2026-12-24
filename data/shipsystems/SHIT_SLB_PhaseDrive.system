@@ -1,0 +1,48 @@
+{
+    "id": "SHIT_SLB_PhaseDrive",
+    "type": "PHASE_CLOAK",
+    "aiType": "PHASE_CLOAK",
+    "statsScript": "shit.slb.shipsystems.SHIT_SLB_PhaseStats",
+    "runScriptWhilePaused": true,
+    "runScriptWhileIdle": true,
+    "blockActionsWhileChargingDown": false,
+    "canNotCauseOverload": true,
+    "phaseHighlight": "_glow1",
+    "phaseDiffuse": "_glow2",
+    "effectColor1": [
+        120,
+        255,
+        170,
+        255
+    ],
+    "effectColor2": [
+        0,
+        220,
+        130,
+        255
+    ],
+    "clampTurnRateAfter": true,
+    "clampMaxSpeedAfter": true,
+    "engineGlowColor": [
+        90,
+        170,
+        255,
+        255
+    ],
+    "engineGlowContrailColor": [
+        90,
+        170,
+        255,
+        0
+    ],
+    "engineGlowLengthMult": 1.0,
+    "engineGlowWidthMult": 1.0,
+    "engineGlowGlowMult": 1.0,
+    "soundFilterType": "LOWPASS",
+    "soundFilterGain": 0.75,
+    "soundFilterGainHF": 0,
+    "shipAlpha": 1,
+    "useSound": "SHIT_SLB_phase_activate",
+    "deactivateSound": "SHIT_SLB_phase_deactivate",
+    "outOfUsesSound": "SHIT_SLB_phase_collision"
+}

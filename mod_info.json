@@ -1,0 +1,33 @@
+{
+  "id": "SHIT", # 
+  "name": "Sector Hulls N' Intergalactic Treasures", # Displayed to the player
+  "author": "NoidDev",
+  "utility": false,
+  "version": "0.1 prerelease",
+  "description": "Variety Ship and Content Pack.",
+  "gameVersion": "0.98",
+  "jars": [ "jars/SHIT.jar" ],
+  "modPlugin": "author.modname.SHITPlugin",
+  "dependencies": [
+    {
+      "id": "swp",
+      "name": "Ship/Weapon Pack",
+      "version": "1.17.0"
+    },
+    #{
+    #    "id": "lw_lazylib",
+    #    "name": "LazyLib",
+    #    #"version": "2.7b"
+    #},
+    #{
+    #    "id": "MagicLib",
+    #    "name": "MagicLib",
+    #    #"version": "0.34"
+    #},
+    #{
+    #    "id": "shaderLib",
+    #    "name": "GraphicsLib",
+    #    #"version": "1.5.1"
+    #}
+  ],
+}

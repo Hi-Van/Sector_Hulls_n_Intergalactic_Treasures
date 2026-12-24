@@ -1,0 +1,54 @@
+{
+    "id": "SHIT_SLB_Cannon",
+    "specClass": "projectile",
+    "type": "ENERGY",
+    "size": "MEDIUM",
+    "turretSprite": "graphics/SHIT/weapons/SHIT_SLB_Cannon.png",
+    "turretGlowSprite": "graphics/SHIT/weapons/SHIT_SLB_Cannon_Glow.png",
+    "hardpointSprite": "",
+    "hardpointGlowSprite": "graphics/SHIT/weapons/SHIT_SLB_Cannon_Glow.png",
+    "glowColor": [
+        90,
+        255,
+        150,
+        255
+    ],
+    "turretOffsets": [
+        47.75,
+        9.5,
+        47.75,
+        -9.5
+    ],
+    "turretAngleOffsets": [
+        0,
+        0
+    ],
+    "hardpointOffsets": [
+        47.75,
+        9.5,
+        47.75,
+        -9.5
+    ],
+    "hardpointAngleOffsets": [
+        0,
+        0
+    ],
+    "barrelMode": "LINKED",
+    "animationType": "GLOW_AND_FLASH",
+    "muzzleFlashSpec": {
+        "length": 15.0,
+        "spread": 15.0,
+        "particleSizeMin": 5.0,
+        "particleSizeRange": 10.0,
+        "particleDuration": 0.2,
+        "particleCount": 10,
+        "particleColor": [
+            90,
+            255,
+            150,
+            255
+        ]
+    },
+    "autocharge": true,
+    "projectileSpecId": "SHIT_SLB_Cannon_shot"
+}

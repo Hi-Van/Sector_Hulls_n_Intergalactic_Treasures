@@ -1,0 +1,13 @@
+id,type,size,intensity,fadeout,color,offset,hit size,hit intensity,hit fadeout,hit color,flash size,flash intensity,flash fadeout,flash color,flash offset,chance,fighter dim
+,,,,,,,,,,,,,,,,,
+#PROJECTILES,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,
+Quasar_Pulse_Shot,projectile,180,1.6,0.4,"[123,230,255,255]",,80,0.2,0.2,"[123,230,255,255]",180,1.6,0.3,"[123,230,255,255]",,1,TRUE
+,,,,,,,,,,,,,,,,,
+#BEAMS,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,
+SHIT_Quasar_Cannon,beam,250,1.8,,"[123,230,255,255]",,80,0.2,,"[123,230,255,255]",250,1.8,,"[123,230,255,255]",,1,TRUE
+,,,,,,,,,,,,,,,,,
+#MISSILES,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,
+Chaselight_Seeker_Shot,projectile,90,1,0.65,"[123,230,255,255]",,50,0.9,0.3,"[123,230,255,255]",,,,,,1,FALSE

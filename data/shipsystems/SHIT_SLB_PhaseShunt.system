@@ -1,0 +1,23 @@
+{
+    "id": "SHIT_SLB_PhaseShunt",
+    "type": "STAT_MOD",
+    "aiType": "CUSTOM",
+    "aiScript": "shit.slb.shipsystems.ai.SHIT_SLB_PhaseShuntAI",
+    "statsScript": "shit.slb.shipsystems.SHIT_SLB_PhaseShuntStats",
+    "jitterColor": [
+        120,
+        255,
+        170,
+        50
+    ],
+    "jitterCopies": 5,
+    "jitterRange": 10,
+    "jitterRangeRadiusFraction": 0.05,
+    "fadeActivationSoundOnChargedown": false,
+    "useSound": "SHIT_SLB_PhaseShunt_activate",
+    "aiHints": {
+        "activeSpeedIncrease": 0,
+        "burstMovementPotential": 0,
+        "averageSpeedIncrease": 0
+    }
+}

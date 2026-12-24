@@ -1,0 +1,137 @@
+{
+# Any custom music your mod adds can be added here, then played via code using one of the song methods in `Global.getSoundPlayer()`.
+# "music":{
+#		"music_campaign":[
+#			{"file":"miscallenous_corvus_campaign_music.ogg","source":"sounds/music/music.bin","volume":1}, 
+#		],
+#
+# 'source' can also be a directory
+#		"music_default_market_neutral":[
+#			{
+#				"source":"sounds/music/music.bin",
+#				"volume":0.8,
+#				"files":[
+#					"faction_generic_market_01_neutral_var01.ogg",
+#					"faction_generic_market_01_neutral_var02.ogg",
+#				],
+#				"randomStart":true, 
+#			},
+#		],
+#	},
+	
+# Loose sound files for anything else, e.g. weapons, systems, or any other effects.
+# They may be played via code using one of the sound methods in `Global.getSoundPlayer()`.
+#    "mote_attractor_launch_mote":[
+#            {"file":"sounds/sfx_systems/mote_attractor_spawn_01.ogg","pitch":1,"volume":0.4},
+#            {"file":"sounds/sfx_systems/mote_attractor_spawn_02.ogg","pitch":1,"volume":0.4},
+#    ],
+		        "Quasar_Cannon_Fire":[
+                {"file":"sounds/SHIT/fx/SHIT_Weapons/Quasar_Cannon_Fire.ogg","pitch":1.0,"volume":1.25},
+				{"file":"sounds/SHIT/fx/SHIT_Weapons/Quasar_Cannon_Fire.ogg","pitch":1.02,"volume":1.25},
+                {"file":"sounds/SHIT/fx/SHIT_Weapons/Quasar_Cannon_Fire.ogg","pitch":1.03,"volume":1.25} 	
+				],
+
+		        "Quasar_Cannon_Loop":[
+                {"file":"sounds/SHIT/fx/SHIT_Weapons/Quasar_Cannon_Loop.ogg","pitch":1.0,"volume":1.30},
+                {"file":"sounds/SHIT/fx/SHIT_Weapons/Quasar_Cannon_Loop.ogg","pitch":1.02,"volume":1.30},	
+                {"file":"sounds/SHIT/fx/SHIT_Weapons/Quasar_Cannon_Loop.ogg","pitch":1.04,"volume":1.30}					
+				],
+				
+		        "Chaselight_Seeker":[
+                {"file":"sounds/SHIT/fx/SHIT_Weapons/Chaselight_Seeker.ogg","pitch":1.0,"volume":0.30},
+                {"file":"sounds/SHIT/fx/SHIT_Weapons/Chaselight_Seeker.ogg","pitch":1.02,"volume":0.30},	
+                {"file":"sounds/SHIT/fx/SHIT_Weapons/Chaselight_Seeker.ogg","pitch":1.04,"volume":0.30}					
+				],
+
+		        "Quasar_Pulse":[
+                {"file":"sounds/SHIT/fx/SHIT_Weapons/Quasar_Pulse.ogg","pitch":1.0,"volume":0.40},
+                {"file":"sounds/SHIT/fx/SHIT_Weapons/Quasar_Pulse.ogg","pitch":1.02,"volume":0.40},	
+                {"file":"sounds/SHIT/fx/SHIT_Weapons/Quasar_Pulse.ogg","pitch":1.04,"volume":0.40}					
+				],
+
+				 "Temporal_Shift":[
+                {"file":"sounds/SHIT/fx/SHIT_Systems/temporal_shift.ogg","pitch":1.0,"volume":1.1},
+                {"file":"sounds/SHIT/fx/SHIT_Systems/temporal_shift.ogg","pitch":1.02,"volume":1.1},					
+				],
+				
+				"Quasar_Cannon_Burst":[
+				{"file":"sounds/SHIT/fx/SHIT_Weapons/Quasar_Cannon_Burst.ogg","pitch":1.0,"volume":1.25},
+				{"file":"sounds/SHIT/fx/SHIT_Weapons/Quasar_Cannon_Burst.ogg","pitch":1.02,"volume":1.25},
+                {"file":"sounds/SHIT/fx/SHIT_Weapons/Quasar_Cannon_Burst.ogg","pitch":1.03,"volume":1.25} 	
+				],
+
+		# STARLIGHT BUNNY (SHIT_SLB)
+		"SHIT_SLB_phase_activate":[
+			{"file":"sounds/sfx_systems/phase_cloak_activate.ogg","pitch":1.25,"volume":1.0},
+		],
+		"SHIT_SLB_phase_deactivate":[
+			{"file":"sounds/sfx_systems/phase_cloak_deactivate.ogg","pitch":1.25,"volume":1.0},
+		],
+		"SHIT_SLB_phase_collision":[
+			{"file":"sounds/sfx_systems/phase_cloak_collision.ogg","pitch":1.25,"volume":1.0},
+		],
+		"SHIT_SLB_vent_loop":{
+			"sounds":[
+				{"file":"sounds/SHIT/fx/SHIT_Systems/excelsior_vent_loop.ogg","pitch":1,"volume":1},
+			],
+			"SHIT_SLB":{"sounds":[0],"pitch":1,"volume":1},
+			"FIGHTER":{"sounds":[0],"pitch":1,"volume":1},
+			"FRIGATE":{"sounds":[0],"pitch":1,"volume":1},
+			"DESTROYER":{"sounds":[0],"pitch":1,"volume":1},
+			"CRUISER":{"sounds":[0],"pitch":1,"volume":1},
+			"CAPITAL_SHIP":{"sounds":[0],"pitch":1,"volume":1},
+		},
+		"SHIT_SLB_vent_start":{
+			"sounds":[
+				{"file":"sounds/SHIT/fx/SHIT_Systems/excelsior_vent_start.ogg","pitch":1,"volume":1},
+			],
+			"SHIT_SLB":{"sounds":[0],"pitch":1,"volume":1},
+			"FIGHTER":{"sounds":[0],"pitch":1,"volume":1},
+			"FRIGATE":{"sounds":[0],"pitch":1,"volume":1},
+			"DESTROYER":{"sounds":[0],"pitch":1,"volume":1},
+			"CRUISER":{"sounds":[0],"pitch":1,"volume":1},
+			"CAPITAL_SHIP":{"sounds":[0],"pitch":1,"volume":1},
+		},
+		"SHIT_SLB_PhaseShunt_activate":[
+			{"file":"sounds/SHIT/fx/SHIT_Systems/temporal_shift.ogg","pitch":0.95,"volume":0.85},
+			{"file":"sounds/SHIT/fx/SHIT_Systems/temporal_shift.ogg","pitch":1.0,"volume":0.85},
+			{"file":"sounds/SHIT/fx/SHIT_Systems/temporal_shift.ogg","pitch":1.05,"volume":0.85},
+		],
+		"SHIT_SLB_PhaseShunt_impact":[
+			{"file":"sounds/SHIT/fx/SHIT_Systems/excelsior_vent_start.ogg","pitch":1.12,"volume":0.8},
+			{"file":"sounds/SHIT/fx/SHIT_Systems/excelsior_vent_start.ogg","pitch":1.15,"volume":0.8},
+			{"file":"sounds/SHIT/fx/SHIT_Systems/excelsior_vent_start.ogg","pitch":1.18,"volume":0.8},
+		],
+
+		# STARLIGHT BUNNY CANNON (SHIT_SLB_Cannon)
+		"SHIT_SLB_Cannon_Fire_0":[
+			{"file":"sounds/SHIT/fx/SHIT_Weapons/chemrail_lv1_fire1.ogg","pitch":0.97,"volume":0.65},
+			{"file":"sounds/SHIT/fx/SHIT_Weapons/chemrail_lv1_fire1.ogg","pitch":1.0,"volume":0.68},
+			{"file":"sounds/SHIT/fx/SHIT_Weapons/chemrail_lv1_fire1.ogg","pitch":1.03,"volume":0.70},
+		],
+		"SHIT_SLB_Cannon_Fire_4":[
+			{"file":"sounds/SHIT/fx/SHIT_Weapons/chemrail_lv2_fire1.ogg","pitch":0.97,"volume":0.70},
+			{"file":"sounds/SHIT/fx/SHIT_Weapons/chemrail_lv2_fire1.ogg","pitch":1.0,"volume":0.74},
+			{"file":"sounds/SHIT/fx/SHIT_Weapons/chemrail_lv2_fire1.ogg","pitch":1.03,"volume":0.76},
+		],
+		"SHIT_SLB_Cannon_Fire_12":[
+			{"file":"sounds/SHIT/fx/SHIT_Weapons/chemrail_lv3_fire1.ogg","pitch":0.97,"volume":0.78},
+			{"file":"sounds/SHIT/fx/SHIT_Weapons/chemrail_lv3_fire1.ogg","pitch":1.0,"volume":0.82},
+			{"file":"sounds/SHIT/fx/SHIT_Weapons/chemrail_lv3_fire1.ogg","pitch":1.03,"volume":0.84},
+		],
+		"SHIT_SLB_Cannon_Fire_24":[
+			{"file":"sounds/SHIT/fx/SHIT_Weapons/chemrail_lv4_fire1.ogg","pitch":0.97,"volume":0.86},
+			{"file":"sounds/SHIT/fx/SHIT_Weapons/chemrail_lv4_fire1.ogg","pitch":1.0,"volume":0.90},
+			{"file":"sounds/SHIT/fx/SHIT_Weapons/chemrail_lv4_fire1.ogg","pitch":1.03,"volume":0.92},
+		],
+		"SHIT_SLB_Cannon_Fire_40":[
+			{"file":"sounds/SHIT/fx/SHIT_Weapons/Quasar_Pulse.ogg","pitch":0.97,"volume":0.75},
+			{"file":"sounds/SHIT/fx/SHIT_Weapons/Quasar_Pulse.ogg","pitch":1.0,"volume":0.80},
+			{"file":"sounds/SHIT/fx/SHIT_Weapons/Quasar_Pulse.ogg","pitch":1.03,"volume":0.82},
+		],
+		"SHIT_SLB_Cannon_Fire_60":[
+			{"file":"sounds/SHIT/fx/SHIT_Weapons/Chaselight_Seeker.ogg","pitch":0.97,"volume":0.85},
+			{"file":"sounds/SHIT/fx/SHIT_Weapons/Chaselight_Seeker.ogg","pitch":1.0,"volume":0.90},
+			{"file":"sounds/SHIT/fx/SHIT_Weapons/Chaselight_Seeker.ogg","pitch":1.03,"volume":0.92},
+		],
+}

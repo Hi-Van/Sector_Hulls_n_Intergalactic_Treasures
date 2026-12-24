@@ -1,0 +1,2 @@
+trail,projectile,sprite,minLength,fadeIn,duration,fadeOut,sizeIn,sizeOut,colorIn,colorOut,opacity,textLength,textScroll,randomTextureOffset,distance,dispersion,drift,frameOffsetMult,fadeOnFadeOut,angleAdjustment,additive,velocityIn,velocityOut,randomVelocity,angle,rotationIn,rotationOut,randomRotation,renderBelowExplosions
+Quasar_Pulse_Shot,Quasar_Pulse_Shot,trail_clean,10,0,0,0.18,60,40,"[123,230,255]","[108,138,255]",0.7,300,-300,true,30,0,1,,TRUE,FALSE,TRUE,200,200,0,0,50,10,false,false

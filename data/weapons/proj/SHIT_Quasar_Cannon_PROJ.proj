@@ -1,0 +1,18 @@
+{
+	"id":"Quasar_Cannon",
+	"specClass":"projectile",
+	"spawnType":"BALLISTIC_AS_BEAM",
+	"collisionClass":"RAY",
+	"collisionClassByFighter":"RAY_FIGHTER",
+	"length":1500.0,
+	"width":50.0,
+	"hitGlowRadius":100,
+	"fadeTime":0.25,
+	"fringeColor":[123,230,255,255],
+	"coreColor":[255,255,255,255],
+	"glowColor": [123,230,255,255],
+	"glowRadius":50,
+	"textureType":"SMOOTH",  # only needed for BEAM spawnType
+	"textureScrollSpeed":-256.0,
+	"pixelsPerTexel":1.0,
+}

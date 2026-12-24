@@ -1,0 +1,51 @@
+id,type,text1,text2,text3,text4,notes,,,
+# Types: WEAPON,SHIP,RESOURCE,CUSTOM,ACTION_TOOLTIP,ASTEROID,PLANET,SHIP_SYSTEM,FACTION,TERRAIN
+#astral,SHIP,Text goes here,,,,,,,
+SHIT_Empyrean,SHIP,"Welcome to TriPadDataRecovery.EXE (v8.97A.64 - Alpha Branch)
+* Scraping Data . . . Done.
+* Compiling Data . . . Done.
+* Decoding Data . . . Done.
+
+[ERROR] DATA CORRUPTED IN SECTORS 5, 91, 212
+
+. . .
+
+Override successful
+
+Complete!
+
+[Date C+82.12] 
+[04:04:39] Hybrasil, this is the TTS Long Run reporting in from staging point November. Fleet has assembled, proceeding with Operation Argonaut.
+[04:22:39] TTS Magdeburg and TTS Panther report debris near Misha IV black site. Reports inconsistent with briefing, we're sending in salvage rigs to investigate.
+[04:54:11] Command, Misha IV is... beautiful. Probes report rich resource deposits, a perfect atmospheric composition of nitrogen and oxygen... Survey data will be compiled for review.
+[04:55:59] (Indistinct chatter) ""... it's kind of beautiful out here, I've never seen lights like those...""
+[04:56:04] [Transmissions] [Communications from TTS Roadless Camelot, TTS Sidehill, TTS Pied Piper terminate]
+[04:56:21] Contact, exchanging fire. We have confirmed visual of the vessel. Salvage rigs have been wiped out, Hyperions moving to engage.
+[04:56:27] That's... command, briefing inconsistent. This isn't an AI vesse-
+[04:56:31] [Transmissions] [Communications from TTS Magdeburg, TTS Nagato terminate]
+[04:56:43] [Transmissions] [Communications from TTS Daggerpoint, TTS Panther terminate]
+[04:56:47] HYBRASIL, THIS IS THE TTS LONG RUN. PARAGON-CLASS TTS DAGGERPOINT IS DOWN. REPEAT, DAGGERPOINT IS DOWN. AURORA-CLASS ESCORT TTS LONGBOW IS... OH MY GOD.
+[04:56:49] [Tactical] [Target flux readings exceed instrument maximums]
+[04:56:51] [Transmissions] [Communications from TTS Longbow terminates]
+[04:56:54] [Transmissions] Outbound TTS Long Run SOS signal to Hybrasil High Command
+[04:56:55] [Transmissions] Outbound TTS Long Run SOS signal to Hybrasil High Command
+[04:56:56] [Transmissions] Outbound TTS Long Run SOS signal to Hybrasil High Command
+[04:56:59] HYBRASIL, THIS IS THE TTS LONG RUN, REQUESTING REINFORCEMENTS! 
+[04:57:09] [Transmissions] [Communications from TTS Katan terminates]
+[04:57:15] [Transmissions] [Communications from TTS Yanagi terminates]
+[04:57:22] [Transmissions] [TTS Longrun issues full retreat]
+[04:57:30] THE FLEET IS GONE, REPEAT, THE FLEET IS GONE. COMMAND, REQUESTING REINFORCEMENTS!
+[04:58:02] TTS LONG RUN SOS! OUR TACHYONS AREN'T DOING A DAMN THING, TTS LONG RUN SOS!
+[04:58:21] [Tactical] [Target flux readings exceed instrument maximums]
+[04:58:23] TTS LONG RUN SOS, FORTRESS SHIELD FAILING! TTS LONG RUN SO-
+
+End of log. 
+
+Thank you for using TriPadDataRecovery. For assistance, please contact the Eochu Bres TriPad department.",Artificial Quasar Reactor Vessel,"A rare product of post-collapse design, the Empyrean-class capital is the result of AI-assisted design combined with classified, theoretical Domain technologies. Its weaponry leverages the artificial quasar within its core to deliver swift, decisive strikes at a moment's notice.",,,Domain Culminum,,
+SHIT_Quasar_Cannon,WEAPON,"""I never considered myself an adherent of the faith, but lately... the team and I are beginning to understand.""
+- Development Log #91, recovered from Misha IV black site",Particle Accelerator ,,,,Domain Culminum,,
+SHIT_Quasar_Pulse,WEAPON,"""Elaboration: A simple hypercharge of the traditional thermal pulse achieved through spinal-mounted transplutonic-enriched coils.""
+- Development Log #91, recovered from black site Misha IV",Particle Splitter,,,,Domain Culminum,,
+SHIT_CLC,WEAPON,"""The wretches scoffed, but Ludd’s words gnawed at the walls of their certainty. For a fleeting moment, they felt the coldness within their own hearts, a chalice their machines could not fill. The men came to fear Him- not of His might, but of the light they could neither comprehend nor control.""
+- The Book of Ludd, Parables 10:1",Particle Trackers,,,,Domain Culminum,,
+M_Drive,SHIP_SYSTEM,Temporarily overcharges thrusters to enable short bursts of extreme omnidirectional movement.,Temporal Shift,,,,Domain Culminum,,

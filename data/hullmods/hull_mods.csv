@@ -1,0 +1,9 @@
+name,id,tier,rarity,tech/manufacturer,tags,uiTags,base value,unlocked,hidden,hiddenEverywhere,cost_frigate,cost_dest,cost_cruiser,cost_capital,script,desc,short,sModDesc,sprite
+Starlight Reactor,shit_slb_reactor,,,,codex_require_related,,,,TRUE,,0,0,0,0,shit.slb.hullmods.SHIT_SLB_Reactor,"Reduces overload time by %s, but causes the ship to take severe damage while overloaded. Increases vent rate by %s.
+
+Damages nearby ships while venting; the amount of destruction depends on the overall vent rate.
+
+The reactor is capable of shunting energies to p-space, granting %s EMP reduction and dissipating %s of beam damage. The ship generates hard flux when dissipating beam damage.",,,
+Starlight Phase Drive,shit_slb_phasedrive,,,,codex_require_related,,,,TRUE,,0,0,0,0,shit.slb.hullmods.SHIT_SLB_PhaseDrive,"This ship tears into p-space using techniques lost to humanity. Activates p-tuned nanomachines to repair the ship while phased. Unlike standard phase systems, the Phase Drive drains flux and greatly increases the ship's speed at high flux levels.
+
+Also reduces phase cloak cooldown by %s.",,,
