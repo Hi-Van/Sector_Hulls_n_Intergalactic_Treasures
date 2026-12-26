@@ -84,6 +84,7 @@ Make a new SHIT ship called [name], cloned from the [template ship] in [source m
 | [docs/agent/workflow.md](docs/agent/workflow.md) | Field-by-field clone workflow, phases 0 to 5, with the worked `swp_excelsior` to `SHIT_SLB` example. |
 | [docs/agent/build-and-test.md](docs/agent/build-and-test.md) | Compile, rebuild `jars/SHIT.jar`, validate, make a temporary copy and test mission, launch, and report. |
 | [docs/agent/pitfalls.md](docs/agent/pitfalls.md) | Known failure modes and fixes for this mod. |
+| [docs/agent/runbook-nosuchmethod-crash.md](docs/agent/runbook-nosuchmethod-crash.md) | Debug a NoSuchMethodError caused by compiling a jar against a stub dependency class. |
 | [docs/agent/one-shot-prompt.md](docs/agent/one-shot-prompt.md) | Copy-paste prompt template for non-technical users. |
 | [scripts/validate_mod.py](scripts/validate_mod.py) | Static cross-reference checker, run as `python3 scripts/validate_mod.py --ship <HULL_ID>`. |
 | [.opencode/skills/starsector-ship-clone/SKILL.md](.opencode/skills/starsector-ship-clone/SKILL.md) | Skill-tool wrapper of this playbook for agents that have a skill system. |
